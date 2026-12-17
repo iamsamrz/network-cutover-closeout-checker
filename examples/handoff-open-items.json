@@ -1,0 +1,15 @@
+{
+  "outcome": "pending",
+  "evaluated_at": "2026-12-20T03:42:00+00:00",
+  "open_items": [
+    {
+      "check": "Site B routing neighbor",
+      "status": "pending",
+      "reason": "Observation is stale or future-dated",
+      "expected": "established",
+      "observed": "established",
+      "observed_at": "2026-12-19T22:38:30-05:00",
+      "action": "Collect a fresh post-rollback observation."
+    }
+  ]
+}
